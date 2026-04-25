@@ -1,11 +1,11 @@
-🚀 Excited to share my project: Student Management System built using Java Swing.
+🚀**Excited to share my project: Student Management System built using Java Swing.**
 
 This project was designed to strengthen my understanding of Core Java by creating a complete desktop application that solves a common real-world problem of managing student records efficiently.
 
-📌 Project Overview:
+📌 **Project Overview:**
 The system allows users to manage student information such as ID, name, and age through an interactive graphical interface. Instead of storing data temporarily, I also implemented file handling so records remain saved even after the application is closed.
 
-📌 Key Features:
+**📌 Key Features:**
 
 ✅ Add new student records
 
@@ -24,7 +24,7 @@ The system allows users to manage student information such as ID, name, and age 
 ✅ User-friendly GUI using Java Swing components
 
 
-🛠 Tech Stack:
+🛠 **Tech Stack:**
 Java, Java Swing, OOP, Collections Framework, File Handling
 
 📚 Concepts Applied:
@@ -43,7 +43,8 @@ Java, Java Swing, OOP, Collections Framework, File Handling
 
 ✔ Modular code design using separate layers
 
-📚 What I Learned:
+**📚 What I Learned:**
+
 ✔ How to convert Java concepts into a working real-world application
 
 ✔ Building GUI applications using Swing
